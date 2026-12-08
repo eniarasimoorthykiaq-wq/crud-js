@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Employee Management</title>
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    </head>
+    <body class="bg-gray-100 p-8">
+    <div class="max-w-4xl mx-auto bg-white p-6 rounded-lg shadow">
+        <h1 class="text-2xl font-bold text-center mb-6">Employee Management System</h1>
+        <div class="grid grid-cols-3 gap-3 mb-4">
+            <input id="name" type="text" placeholder="Name" class="border p-2 rounded">
+            <input id="email" type="email" placeholder="Email" class="border p-2 rounded">
+            <input id="mobile" type="tel" placeholder="Mobile Number" class="border p-2 rounded">
+        </div>
+        <div class="text-center mb-6">
+            <button id="addBtn" onclick="addEmployee()" class="bg-blue-500 text-white px-5 py-2 rounded">Add Employee</button>
+            <button id="updateBtn" onclick="updateEmployee()" class="bg-green-500 text-white px-5 py-2 rounded hidden">Update Employee</button>
+        </div>
+        <table class="w-full table-fixed border-collapse>">
+            <thead class="bg-gray-200">
+                <tr>
+                    <th class="border p-2 w-[10%]">ID</th>
+                    <th class="border p-2 w-[20%]">Name</th>
+                    <th class="border p-2 w-[25%]">Email</th>
+                    <th class="border p-2 w-[20%]">Mobile</th>
+                    <th class="border p-2 w-[25%]">Actions</th>
+                </tr>
+            </thead>
+            <tbody id="list"></tbody>
+        </table>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
+    
